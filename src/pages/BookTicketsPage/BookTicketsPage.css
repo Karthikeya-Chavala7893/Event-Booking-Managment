@@ -1,0 +1,49 @@
+.book-tickets { min-height: calc(100vh - 64px); padding-bottom: var(--space-xl); }
+.book-tickets__breadcrumb { padding: var(--space-md) 0 var(--space-sm); }
+.book-tickets__header { margin-bottom: var(--space-lg); }
+.book-tickets__title { font-family: var(--font-headline); font-size: var(--text-headline-lg); font-weight: 600; margin-bottom: 4px; }
+.book-tickets__subtitle { font-size: var(--text-body-md); color: var(--color-on-surface-variant); }
+.book-tickets__grid { display: grid; grid-template-columns: 1fr 360px; gap: var(--space-lg); align-items: flex-start; }
+.book-tickets__form { padding: var(--space-md); }
+.book-tickets__form-heading { font-family: var(--font-headline); font-size: var(--text-headline-md); font-weight: 600; margin-bottom: var(--space-md); }
+.book-tickets__form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+.book-tickets__qty-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.book-tickets__qty-label { font-size: var(--text-body-md); font-weight: 600; }
+.book-tickets__qty-control { display: flex; align-items: center; gap: 0; border: 1.5px solid var(--color-outline-variant); border-radius: var(--radius-md); overflow: hidden; }
+.book-tickets__qty-btn { width: 40px; height: 40px; font-size: 18px; font-weight: 600; background: var(--color-surface-container); border: none; cursor: pointer; color: var(--color-on-surface); transition: background var(--transition-fast); }
+.book-tickets__qty-btn:hover:not(:disabled) { background: var(--color-surface-high); }
+.book-tickets__qty-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.book-tickets__qty-value { width: 48px; text-align: center; font-size: var(--text-body-md); font-weight: 700; }
+.book-tickets__qty-note { font-size: var(--text-label-sm); color: var(--color-on-surface-variant); }
+.book-tickets__submit { width: 100%; justify-content: center; }
+.book-tickets__summary { position: sticky; top: 88px; }
+.book-tickets__summary-card { padding: var(--space-md); }
+.book-tickets__summary-heading { font-family: var(--font-headline); font-size: var(--text-headline-md); font-weight: 600; margin-bottom: var(--space-md); }
+.book-tickets__summary-event { display: flex; gap: 12px; align-items: flex-start; }
+.book-tickets__summary-img { width: 72px; height: 52px; border-radius: var(--radius-sm); object-fit: cover; flex-shrink: 0; }
+.book-tickets__summary-img-placeholder { width: 72px; height: 52px; border-radius: var(--radius-sm); background: var(--color-surface-container); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.book-tickets__summary-img-placeholder .material-symbols-outlined { font-size: 24px; color: var(--color-outline-variant); }
+.book-tickets__summary-event strong { display: block; font-size: var(--text-label-bold); font-weight: 600; margin-bottom: 2px; }
+.book-tickets__summary-event p { font-size: var(--text-label-sm); color: var(--color-on-surface-variant); }
+.book-tickets__summary-row { display: flex; justify-content: space-between; font-size: var(--text-label-bold); color: var(--color-on-surface-variant); margin-bottom: 6px; }
+.book-tickets__summary-total { font-size: var(--text-body-md); font-weight: 700; color: var(--color-on-surface); }
+@media (max-width: 1024px) { .book-tickets__grid { grid-template-columns: 1fr; } .book-tickets__summary { position: static; } }
+@media (max-width: 640px) { .book-tickets__form-grid { grid-template-columns: 1fr; } }
+
+.book-tickets__payment-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  background: var(--color-surface-container);
+  border-radius: var(--radius-sm);
+}
+
+.book-tickets__payment-note .material-symbols-outlined {
+  font-size: 16px;
+  color: #059669;
+}
+

@@ -1,0 +1,56 @@
+.confirm-modal {
+  background: white;
+  border-radius: 16px;
+  padding: 32px 28px 24px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  animation: slideUp 0.2s ease;
+}
+
+.confirm-modal__icon {
+  margin-bottom: 16px;
+}
+
+.confirm-modal__icon--danger {
+  font-size: 48px;
+  color: #DC2626;
+}
+
+.confirm-modal__icon--info {
+  font-size: 48px;
+  color: #3755C3;
+}
+
+.confirm-modal__title {
+  font-family: var(--font-headline);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-bottom: 10px;
+}
+
+.confirm-modal__message {
+  font-size: var(--text-body-md);
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.confirm-modal__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Danger button variant */
+.btn-danger {
+  background: #DC2626;
+  color: white;
+  border: none;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #b91c1c;
+}
